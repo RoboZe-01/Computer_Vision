@@ -1,0 +1,7 @@
+# Virtual Environment
+cv_env/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
